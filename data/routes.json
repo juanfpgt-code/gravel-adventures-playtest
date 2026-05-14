@@ -1,0 +1,764 @@
+{
+  "nodes": {
+    "lieja": {
+      "label": "Liège",
+      "type": "city",
+      "role": "Hub",
+      "services": {
+        "lodging": [
+          "camping",
+          "hostel",
+          "hotel"
+        ],
+        "market": [
+          "buy_water",
+          "buy_food",
+          "buy_gel"
+        ],
+        "workshop": [
+          "basic_repair",
+          "medium_repair",
+          "full_repair"
+        ]
+      },
+      "conns": [
+        "huy"
+      ]
+    },
+    "huy": {
+      "label": "Huy",
+      "type": "stop",
+      "role": "Market",
+      "services": {
+        "market": [
+          "buy_water",
+          "buy_food"
+        ]
+      },
+      "conns": [
+        "lieja",
+        "namur"
+      ]
+    },
+    "namur": {
+      "label": "Namur",
+      "type": "stop",
+      "role": "Junction",
+      "services": {},
+      "conns": [
+        "huy",
+        "vallee_sauvage",
+        "anhee",
+        "ciney"
+      ]
+    },
+    "vallee_sauvage": {
+      "label": "Vallée Sauvage",
+      "type": "event",
+      "role": "Bivouac",
+      "services": {
+        "lodging": [
+          "camping"
+        ]
+      },
+      "conns": [
+        "namur",
+        "dinant"
+      ]
+    },
+    "ciney": {
+      "label": "Ciney",
+      "type": "stop",
+      "role": "Workshop",
+      "services": {
+        "workshop": [
+          "basic_repair",
+          "buy_tools"
+        ]
+      },
+      "conns": [
+        "namur",
+        "rochefort"
+      ]
+    },
+    "rochefort": {
+      "label": "Rochefort",
+      "type": "city",
+      "role": "Hub",
+      "services": {
+        "lodging": [
+          "camping",
+          "hostel",
+          "hotel"
+        ],
+        "market": [
+          "buy_water",
+          "buy_food",
+          "buy_gel"
+        ],
+        "workshop": [
+          "basic_repair",
+          "medium_repair",
+          "full_repair"
+        ]
+      },
+      "conns": [
+        "ciney",
+        "dinant"
+      ]
+    },
+    "dinant": {
+      "label": "Dinant",
+      "type": "city",
+      "role": "Hub",
+      "services": {
+        "lodging": [
+          "camping",
+          "hostel",
+          "hotel"
+        ],
+        "market": [
+          "buy_water",
+          "buy_food",
+          "buy_gel"
+        ],
+        "workshop": [
+          "basic_repair",
+          "medium_repair",
+          "full_repair"
+        ]
+      },
+      "conns": [
+        "vallee_sauvage",
+        "anhee",
+        "rochefort",
+        "givet"
+      ]
+    },
+    "givet": {
+      "label": "Givet",
+      "type": "city",
+      "role": "Last Hub",
+      "services": {
+        "lodging": [
+          "camping",
+          "hostel",
+          "hotel"
+        ],
+        "market": [
+          "buy_water",
+          "buy_food",
+          "buy_gel"
+        ],
+        "workshop": [
+          "basic_repair",
+          "medium_repair",
+          "full_repair"
+        ]
+      },
+      "conns": [
+        "dinant",
+        "revin",
+        "bogny"
+      ]
+    },
+    "revin": {
+      "label": "Revin",
+      "type": "stop",
+      "role": "Campsite",
+      "services": {
+        "lodging": [
+          "camping"
+        ],
+        "market": [
+          "buy_water",
+          "buy_food"
+        ]
+      },
+      "conns": [
+        "givet",
+        "charleville"
+      ]
+    },
+    "bogny": {
+      "label": "Bogny-sur-Meuse",
+      "type": "event",
+      "role": "Exposed",
+      "services": {},
+      "conns": [
+        "givet",
+        "charleville"
+      ]
+    },
+    "anhee": {
+      "label": "Anhée",
+      "type": "stop",
+      "role": "Waypoint",
+      "services": {},
+      "conns": [
+        "namur",
+        "dinant"
+      ]
+    },
+    "charleville": {
+      "label": "Charleville-Mézières",
+      "type": "city",
+      "role": "Finish",
+      "services": {
+        "lodging": [
+          "camping",
+          "hostel",
+          "hotel"
+        ],
+        "market": [
+          "buy_water",
+          "buy_food",
+          "buy_gel"
+        ],
+        "workshop": [
+          "basic_repair",
+          "medium_repair",
+          "full_repair"
+        ]
+      },
+      "conns": [
+        "revin",
+        "bogny"
+      ]
+    }
+  },
+  "routesRaw": [
+    {
+      "f": "lieja",
+      "t": "huy",
+      "km": 25,
+      "diff": "easy",
+      "surf": "road",
+      "time": 80,
+      "wear": 5,
+      "remote": false,
+      "desc": "Riverside road — flat, well-paved",
+      "sections": [
+        {
+          "id": "lieja-river-outskirts",
+          "name": "Meuse Riverside Rollout",
+          "description": "A calm paved exit from Liège along the river, with steady rhythm and easy navigation.",
+          "distanceKm": 11,
+          "surface": "road",
+          "difficulty": "easy",
+          "risk": "low",
+          "elevation": "flat",
+          "weatherExposure": "medium",
+          "servicesAvailable": false,
+          "possibleEvents": [
+            "wind",
+            "lost_time"
+          ],
+          "moodText": "The city noise fades behind the sound of tires on clean tarmac.",
+          "speedModifier": 0.98,
+          "fatigueModifier": 0.95,
+          "hydrationModifier": 0.95,
+          "nutritionModifier": 0.95,
+          "bikeWearModifier": 0.9,
+          "eventRiskModifier": 0.8
+        },
+        {
+          "id": "huy-valley-approach",
+          "name": "Huy Valley Approach",
+          "description": "Open valley lanes lead toward Huy, still forgiving but more exposed to weather.",
+          "distanceKm": 14,
+          "surface": "road",
+          "difficulty": "easy",
+          "risk": "low",
+          "elevation": "rolling",
+          "weatherExposure": "high",
+          "servicesAvailable": true,
+          "possibleEvents": [
+            "wind",
+            "lost_time"
+          ],
+          "moodText": "The river keeps you company as the road starts to feel like a journey.",
+          "speedModifier": 1.04,
+          "fatigueModifier": 1.05,
+          "hydrationModifier": 1.08,
+          "nutritionModifier": 1,
+          "bikeWearModifier": 1,
+          "eventRiskModifier": 1.1
+        }
+      ],
+      "physical": {
+        "distanceKm": 25,
+        "elevationGain": 180,
+        "surface": {
+          "asphalt": 0.92,
+          "gravel": 0.08,
+          "mud": 0,
+          "rock": 0
+        },
+        "expectedRideTimeHours": 1.45,
+        "difficulty": "easy",
+        "weatherExposure": "medium",
+        "resupplyPoints": 1,
+        "waterRisk": "low",
+        "bikeStress": "low",
+        "remoteLevel": "low",
+        "noServicesKm": 14,
+        "lastWaterKm": 25,
+        "technicalDifficulty": "low",
+        "mentalLoad": "low"
+      }
+    },
+    {
+      "f": "huy",
+      "t": "namur",
+      "km": 28,
+      "diff": "easy",
+      "surf": "road",
+      "time": 90,
+      "wear": 5,
+      "remote": false,
+      "desc": "Open valley road — good surface",
+      "physical": {
+        "distanceKm": 28,
+        "elevationGain": 220,
+        "surface": {
+          "asphalt": 0.88,
+          "gravel": 0.12,
+          "mud": 0,
+          "rock": 0
+        },
+        "expectedRideTimeHours": 1.6,
+        "difficulty": "easy",
+        "weatherExposure": "medium",
+        "resupplyPoints": 0,
+        "waterRisk": "medium",
+        "bikeStress": "low",
+        "remoteLevel": "low",
+        "noServicesKm": 28,
+        "lastWaterKm": 0,
+        "technicalDifficulty": "low",
+        "mentalLoad": "low"
+      }
+    },
+    {
+      "f": "namur",
+      "t": "vallee_sauvage",
+      "km": 18,
+      "diff": "hard",
+      "surf": "gravel",
+      "time": 90,
+      "wear": 14,
+      "remote": true,
+      "desc": "Into the gorge — steep gravel, no services",
+      "physical": {
+        "distanceKm": 18,
+        "elevationGain": 520,
+        "surface": {
+          "asphalt": 0.12,
+          "gravel": 0.58,
+          "mud": 0.22,
+          "rock": 0.08
+        },
+        "expectedRideTimeHours": 1.85,
+        "difficulty": "hard",
+        "weatherExposure": "low",
+        "resupplyPoints": 0,
+        "waterRisk": "high",
+        "bikeStress": "high",
+        "remoteLevel": "high",
+        "noServicesKm": 18,
+        "lastWaterKm": 0,
+        "technicalDifficulty": "high",
+        "mentalLoad": "high"
+      }
+    },
+    {
+      "f": "vallee_sauvage",
+      "t": "dinant",
+      "km": 14,
+      "diff": "hard",
+      "surf": "gravel",
+      "time": 75,
+      "wear": 12,
+      "remote": true,
+      "desc": "Gorge exit — rough trail, heavy bike wear",
+      "physical": {
+        "distanceKm": 14,
+        "elevationGain": 260,
+        "surface": {
+          "asphalt": 0.08,
+          "gravel": 0.62,
+          "mud": 0.2,
+          "rock": 0.1
+        },
+        "expectedRideTimeHours": 1.35,
+        "difficulty": "hard",
+        "weatherExposure": "low",
+        "resupplyPoints": 0,
+        "waterRisk": "high",
+        "bikeStress": "high",
+        "remoteLevel": "high",
+        "noServicesKm": 14,
+        "lastWaterKm": 0,
+        "technicalDifficulty": "high",
+        "mentalLoad": "medium"
+      }
+    },
+    {
+      "f": "namur",
+      "t": "ciney",
+      "km": 28,
+      "diff": "medium",
+      "surf": "mixed",
+      "time": 100,
+      "wear": 9,
+      "remote": false,
+      "desc": "Ardennes climb — bike co-op at Ciney",
+      "physical": {
+        "distanceKm": 28,
+        "elevationGain": 620,
+        "surface": {
+          "asphalt": 0.55,
+          "gravel": 0.35,
+          "mud": 0.08,
+          "rock": 0.02
+        },
+        "expectedRideTimeHours": 2.15,
+        "difficulty": "medium",
+        "weatherExposure": "medium",
+        "resupplyPoints": 1,
+        "waterRisk": "medium",
+        "bikeStress": "medium",
+        "remoteLevel": "medium",
+        "noServicesKm": 18,
+        "lastWaterKm": 28,
+        "technicalDifficulty": "medium",
+        "mentalLoad": "medium"
+      }
+    },
+    {
+      "f": "ciney",
+      "t": "rochefort",
+      "km": 22,
+      "diff": "medium",
+      "surf": "gravel",
+      "time": 95,
+      "wear": 11,
+      "remote": false,
+      "desc": "Ridge traverse — full services at Rochefort",
+      "physical": {
+        "distanceKm": 22,
+        "elevationGain": 390,
+        "surface": {
+          "asphalt": 0.25,
+          "gravel": 0.58,
+          "mud": 0.12,
+          "rock": 0.05
+        },
+        "expectedRideTimeHours": 1.85,
+        "difficulty": "medium",
+        "weatherExposure": "medium",
+        "resupplyPoints": 1,
+        "waterRisk": "medium",
+        "bikeStress": "medium",
+        "remoteLevel": "medium",
+        "noServicesKm": 16,
+        "lastWaterKm": 22,
+        "technicalDifficulty": "medium",
+        "mentalLoad": "medium"
+      }
+    },
+    {
+      "f": "rochefort",
+      "t": "dinant",
+      "km": 25,
+      "diff": "medium",
+      "surf": "mixed",
+      "time": 95,
+      "wear": 9,
+      "remote": false,
+      "desc": "Ardennes descent — mixed surface to Meuse",
+      "physical": {
+        "distanceKm": 25,
+        "elevationGain": 320,
+        "surface": {
+          "asphalt": 0.48,
+          "gravel": 0.42,
+          "mud": 0.07,
+          "rock": 0.03
+        },
+        "expectedRideTimeHours": 1.8,
+        "difficulty": "medium",
+        "weatherExposure": "medium",
+        "resupplyPoints": 1,
+        "waterRisk": "medium",
+        "bikeStress": "medium",
+        "remoteLevel": "medium",
+        "noServicesKm": 20,
+        "lastWaterKm": 25,
+        "technicalDifficulty": "medium",
+        "mentalLoad": "low"
+      }
+    },
+    {
+      "f": "namur",
+      "t": "anhee",
+      "km": 15,
+      "diff": "easy",
+      "surf": "road",
+      "time": 50,
+      "wear": 4,
+      "remote": false,
+      "desc": "Meuse riverside — quiet road, no services",
+      "physical": {
+        "distanceKm": 15,
+        "elevationGain": 90,
+        "surface": {
+          "asphalt": 0.96,
+          "gravel": 0.04,
+          "mud": 0,
+          "rock": 0
+        },
+        "expectedRideTimeHours": 0.75,
+        "difficulty": "easy",
+        "weatherExposure": "medium",
+        "resupplyPoints": 0,
+        "waterRisk": "low",
+        "bikeStress": "low",
+        "remoteLevel": "low",
+        "noServicesKm": 15,
+        "lastWaterKm": 0,
+        "technicalDifficulty": "low",
+        "mentalLoad": "low"
+      }
+    },
+    {
+      "f": "anhee",
+      "t": "dinant",
+      "km": 12,
+      "diff": "easy",
+      "surf": "road",
+      "time": 40,
+      "wear": 3,
+      "remote": false,
+      "desc": "Short flat stretch — road into Dinant",
+      "physical": {
+        "distanceKm": 12,
+        "elevationGain": 60,
+        "surface": {
+          "asphalt": 0.98,
+          "gravel": 0.02,
+          "mud": 0,
+          "rock": 0
+        },
+        "expectedRideTimeHours": 0.6,
+        "difficulty": "easy",
+        "weatherExposure": "medium",
+        "resupplyPoints": 1,
+        "waterRisk": "low",
+        "bikeStress": "low",
+        "remoteLevel": "low",
+        "noServicesKm": 12,
+        "lastWaterKm": 12,
+        "technicalDifficulty": "low",
+        "mentalLoad": "low"
+      }
+    },
+    {
+      "f": "dinant",
+      "t": "givet",
+      "km": 25,
+      "diff": "medium",
+      "surf": "road",
+      "time": 85,
+      "wear": 7,
+      "remote": false,
+      "desc": "Meuse valley into France — steady climb",
+      "physical": {
+        "distanceKm": 25,
+        "elevationGain": 280,
+        "surface": {
+          "asphalt": 0.82,
+          "gravel": 0.15,
+          "mud": 0.03,
+          "rock": 0
+        },
+        "expectedRideTimeHours": 1.65,
+        "difficulty": "medium",
+        "weatherExposure": "high",
+        "resupplyPoints": 1,
+        "waterRisk": "medium",
+        "bikeStress": "low",
+        "remoteLevel": "medium",
+        "noServicesKm": 20,
+        "lastWaterKm": 25,
+        "technicalDifficulty": "low",
+        "mentalLoad": "medium"
+      }
+    },
+    {
+      "f": "givet",
+      "t": "revin",
+      "km": 18,
+      "diff": "easy",
+      "surf": "mixed",
+      "time": 65,
+      "wear": 6,
+      "remote": false,
+      "desc": "French valley road — campsite at Revin",
+      "physical": {
+        "distanceKm": 18,
+        "elevationGain": 180,
+        "surface": {
+          "asphalt": 0.62,
+          "gravel": 0.32,
+          "mud": 0.06,
+          "rock": 0
+        },
+        "expectedRideTimeHours": 1.25,
+        "difficulty": "easy",
+        "weatherExposure": "medium",
+        "resupplyPoints": 1,
+        "waterRisk": "low",
+        "bikeStress": "low",
+        "remoteLevel": "low",
+        "noServicesKm": 15,
+        "lastWaterKm": 18,
+        "technicalDifficulty": "low",
+        "mentalLoad": "low"
+      }
+    },
+    {
+      "f": "revin",
+      "t": "charleville",
+      "km": 20,
+      "diff": "medium",
+      "surf": "road",
+      "time": 70,
+      "wear": 7,
+      "remote": false,
+      "desc": "Final stage — steady climb to Charleville",
+      "physical": {
+        "distanceKm": 20,
+        "elevationGain": 360,
+        "surface": {
+          "asphalt": 0.86,
+          "gravel": 0.12,
+          "mud": 0.02,
+          "rock": 0
+        },
+        "expectedRideTimeHours": 1.45,
+        "difficulty": "medium",
+        "weatherExposure": "medium",
+        "resupplyPoints": 1,
+        "waterRisk": "medium",
+        "bikeStress": "low",
+        "remoteLevel": "medium",
+        "noServicesKm": 20,
+        "lastWaterKm": 20,
+        "technicalDifficulty": "low",
+        "mentalLoad": "medium"
+      }
+    },
+    {
+      "f": "givet",
+      "t": "bogny",
+      "km": 20,
+      "diff": "hard",
+      "surf": "gravel",
+      "time": 95,
+      "wear": 13,
+      "remote": true,
+      "desc": "Exposed plateau — no services at Bogny",
+      "physical": {
+        "distanceKm": 20,
+        "elevationGain": 480,
+        "surface": {
+          "asphalt": 0.12,
+          "gravel": 0.56,
+          "mud": 0.18,
+          "rock": 0.14
+        },
+        "expectedRideTimeHours": 2.05,
+        "difficulty": "hard",
+        "weatherExposure": "high",
+        "resupplyPoints": 0,
+        "waterRisk": "high",
+        "bikeStress": "high",
+        "remoteLevel": "high",
+        "noServicesKm": 20,
+        "lastWaterKm": 0,
+        "technicalDifficulty": "high",
+        "mentalLoad": "high"
+      }
+    },
+    {
+      "f": "bogny",
+      "t": "charleville",
+      "km": 16,
+      "diff": "hard",
+      "surf": "gravel",
+      "time": 80,
+      "wear": 12,
+      "remote": true,
+      "desc": "Brutal final push — no recovery options",
+      "physical": {
+        "distanceKm": 16,
+        "elevationGain": 380,
+        "surface": {
+          "asphalt": 0.1,
+          "gravel": 0.55,
+          "mud": 0.2,
+          "rock": 0.15
+        },
+        "expectedRideTimeHours": 1.7,
+        "difficulty": "hard",
+        "weatherExposure": "high",
+        "resupplyPoints": 0,
+        "waterRisk": "high",
+        "bikeStress": "high",
+        "remoteLevel": "high",
+        "noServicesKm": 16,
+        "lastWaterKm": 0,
+        "technicalDifficulty": "high",
+        "mentalLoad": "high"
+      }
+    }
+  ],
+  "routeSpine": [
+    "lieja",
+    "huy",
+    "namur",
+    "dinant",
+    "givet",
+    "charleville"
+  ],
+  "diffMeta": {
+    "easy": {
+      "label": "Easy",
+      "col": "#4ade80"
+    },
+    "medium": {
+      "label": "Medium",
+      "col": "#facc15"
+    },
+    "hard": {
+      "label": "Hard",
+      "col": "#f87171"
+    }
+  },
+  "surfMeta": {
+    "road": {
+      "label": "Road",
+      "col": "#60a5fa"
+    },
+    "mixed": {
+      "label": "Mixed",
+      "col": "#c084fc"
+    },
+    "gravel": {
+      "label": "Gravel",
+      "col": "#e8a340"
+    }
+  }
+}

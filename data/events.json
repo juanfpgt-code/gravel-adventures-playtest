@@ -1,0 +1,79 @@
+{
+  "weatherMeta": {
+    "clear": {
+      "label": "Clear",
+      "icon": "☀",
+      "col": "#94a3b8",
+      "hint": null
+    },
+    "rain": {
+      "label": "Rain",
+      "icon": "🌧",
+      "col": "#60a5fa",
+      "hint": "+20% time & energy · +30% wear"
+    },
+    "wind": {
+      "label": "Wind",
+      "icon": "💨",
+      "col": "#a8b8cc",
+      "hint": "+25% energy · +15% time"
+    },
+    "heat": {
+      "label": "Heat",
+      "icon": "🌡",
+      "col": "#fb923c",
+      "hint": "+50% hydration loss · +15% time"
+    }
+  },
+  "randomEvents": [
+    {
+      "id": "rough_road",
+      "label": "Rough road section",
+      "fx": {
+        "bike_condition": -10
+      },
+      "inv": {}
+    },
+    {
+      "id": "heat_wave",
+      "label": "Heat wave hit hard",
+      "fx": {
+        "hydration": -10
+      },
+      "inv": {}
+    },
+    {
+      "id": "lost_time",
+      "label": "Lost time navigating",
+      "fx": {},
+      "inv": {}
+    },
+    {
+      "id": "helpful_local",
+      "label": "Helpful local gave you cash",
+      "fx": {},
+      "inv": {
+        "money": 5
+      }
+    },
+    {
+      "id": "found_water",
+      "label": "Roadside spring — refilled",
+      "fx": {},
+      "inv": {
+        "water": 1
+      }
+    },
+    {
+      "id": "found_food",
+      "label": "Farmhouse stop — got food",
+      "fx": {},
+      "inv": {
+        "food": 1
+      }
+    },
+    null,
+    null,
+    null
+  ]
+}

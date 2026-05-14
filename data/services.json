@@ -1,0 +1,76 @@
+{
+  "actions": {
+    "drink_water": {
+      "label": "Drink Water",
+      "cat": "quick",
+      "inv": { "water": 1 },
+      "fx": { "hydration": 30 },
+      "gain": {},
+      "money": 0,
+      "time": 1,
+      "cap": 100
+    },
+    "eat_food": {
+      "label": "Eat Food",
+      "cat": "quick",
+      "inv": { "food": 1 },
+      "fx": { "nutrition": 25 },
+      "gain": {},
+      "money": 0,
+      "time": 1,
+      "cap": 100
+    },
+    "consume_gel": {
+      "label": "Consume Gel",
+      "cat": "quick",
+      "inv": { "gel": 1 },
+      "fx": { "energy": 20, "hydration": -8 },
+      "gain": {},
+      "money": 0,
+      "time": 1,
+      "cap": 100
+    },
+    "consume_electrolytes": {
+      "label": "Electrolytes",
+      "cat": "quick",
+      "inv": { "electrolytes": 1 },
+      "fx": { "hydration": 18, "morale": 1 },
+      "gain": {},
+      "money": 0,
+      "time": 1,
+      "cap": 100
+    },
+    "use_tools": {
+      "label": "Use Tools",
+      "cat": "quick",
+      "inv": { "tools": 1 },
+      "fx": { "bike_condition": 20 },
+      "gain": {},
+      "money": 0,
+      "time": 1,
+      "cap": 45
+    },
+    "quick_rest": {
+      "label": "Quick Rest",
+      "cat": "quick",
+      "inv": {},
+      "fx": { "energy": 8, "hydration": -4, "nutrition": -2 },
+      "gain": {},
+      "money": 0,
+      "time": 2,
+      "cap": 100
+    }
+  },
+  "packItems": [
+    { "key": "water",         "label": "Bidon",        "action": "drink_water",         "icon": "💧" },
+    { "key": "food",          "label": "Energy bar",   "action": "eat_food",            "icon": "🍎" },
+    { "key": "gel",           "label": "Gel",          "action": "consume_gel",         "icon": "⚡" },
+    { "key": "electrolytes",  "label": "Electrolytes", "action": "consume_electrolytes","icon": "✚" },
+    { "key": "tools",         "label": "Hex keys",     "action": "use_tools",           "icon": "🔧" },
+    { "key": "snack",         "label": "Crisps",       "action": "eat_food",            "icon": "🍪" },
+    { "key": "dry_fruits",    "label": "Mixed nuts",   "action": "eat_food",            "icon": "🥜" },
+    { "key": "prepared_meal", "label": "Pasta tray",   "action": "eat_food",            "icon": "🍽" },
+    { "key": "supply_pack",   "label": "Day kit",      "action": null,                  "icon": "📦" },
+    { "key": "medical_kit",   "label": "First aid",    "action": null,                  "icon": "🩹" }
+  ]
+}

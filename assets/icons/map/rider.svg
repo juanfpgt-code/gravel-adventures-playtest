@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- wheels (Lucide Bike geometry) -->
+  <circle cx="5.5" cy="17.5" r="3.5"/>
+  <circle cx="18.5" cy="17.5" r="3.5"/>
+  <!-- bike frame (Lucide Bike paths) -->
+  <path d="M15 6h2.5l1 3"/>
+  <path d="M8 9h4l3 8H9.5l3.5-8"/>
+  <path d="m5.5 17.5 3.5-8"/>
+  <path d="M12 9l-2-3H7"/>
+  <!-- rider: head (above handlebar area) -->
+  <circle cx="16" cy="3.5" r="1.5"/>
+  <!-- rider: torso (leaning forward over bars) -->
+  <path d="M15.5 5l-2.5 4"/>
+  <!-- rider: arm reaching to bars -->
+  <path d="M13 9l3-1.5"/>
+</svg>

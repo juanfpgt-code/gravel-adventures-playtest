@@ -1,0 +1,92 @@
+{
+  "stages": [
+    {
+      "from": "lieja",
+      "to": "huy",
+      "dominantFeeling": "Excitement and preparation",
+      "typicalServices": ["full_services"],
+      "resourcePressure": "low",
+      "notes": "Use Liège for full preparation before the first transition."
+    },
+    {
+      "from": "huy",
+      "to": "namur",
+      "dominantFeeling": "Transition",
+      "typicalServices": ["basic_town_services"],
+      "resourcePressure": "moderate",
+      "notes": "Basic services remain available, but maintenance is less certain."
+    },
+    {
+      "from": "namur",
+      "to": "vallee_sauvage",
+      "dominantFeeling": "Entering isolation",
+      "typicalServices": ["services_becoming_scarce"],
+      "resourcePressure": "high",
+      "notes": "Leave Namur prepared; the next stop is intentionally sparse."
+    },
+    {
+      "from": "vallee_sauvage",
+      "to": "ciney",
+      "dominantFeeling": "Fatigue and maintenance",
+      "typicalServices": ["workshop_important"],
+      "resourcePressure": "high",
+      "notes": "Ciney is an important maintenance opportunity after isolation."
+    },
+    {
+      "from": "ciney",
+      "to": "rochefort",
+      "dominantFeeling": "Recovery opportunity",
+      "typicalServices": ["balanced_services"],
+      "resourcePressure": "moderate",
+      "notes": "A good moment to rebuild bike condition and rider confidence."
+    },
+    {
+      "from": "rochefort",
+      "to": "dinant",
+      "dominantFeeling": "Comfort and morale",
+      "typicalServices": ["strong_food", "lodging"],
+      "resourcePressure": "low",
+      "notes": "Food and lodging become strong recovery tools."
+    },
+    {
+      "from": "dinant",
+      "to": "givet",
+      "dominantFeeling": "Border transition",
+      "typicalServices": ["strategic_supplies"],
+      "resourcePressure": "moderate",
+      "notes": "Prepare for a more exposed rhythm after Givet."
+    },
+    {
+      "from": "givet",
+      "to": "revin",
+      "dominantFeeling": "Forest isolation",
+      "typicalServices": ["limited_supplies", "camping"],
+      "resourcePressure": "high",
+      "notes": "Services become scarce after Givet."
+    },
+    {
+      "from": "revin",
+      "to": "bogny",
+      "dominantFeeling": "Exposure and exhaustion",
+      "typicalServices": ["almost_none"],
+      "resourcePressure": "very_high",
+      "notes": "Treat this as a pressure section, not a resupply section."
+    },
+    {
+      "from": "bogny",
+      "to": "anhee",
+      "dominantFeeling": "Survival rhythm",
+      "typicalServices": ["minimal_services"],
+      "resourcePressure": "high",
+      "notes": "Minimal support means rider condition matters more than shopping."
+    },
+    {
+      "from": "anhee",
+      "to": "charleville",
+      "dominantFeeling": "Final push",
+      "typicalServices": ["services_increasing_again"],
+      "resourcePressure": "moderate",
+      "notes": "Services return as the route approaches the finish city."
+    }
+  ]
+}

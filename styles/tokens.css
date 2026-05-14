@@ -1,0 +1,57 @@
+/* ── Design tokens — única fuente de verdad ── */
+:root {
+  /* Palette */
+  --bg:     #0a0806;
+  --s1:     #14110b;
+  --s2:     #1a160e;
+  --s3:     #221c12;
+  --bd:     #2a2316;
+  --bd2:    #3a3122;
+  --text:   #e6dfd1;
+  --muted:  #837759;
+  --dim:    #52483a;
+  --amber:  #c8893f;
+  --sun:    #e0a55a;
+  --green:  #6a8a5a;
+  --red:    #9a4a3a;
+  --orange: #a85a2e;
+  --blue:   #6a8aa8;
+  --stone:  #b8a880;
+
+  /* Aliases */
+  --ink:    #0a0806;
+  --paper:  #14110b;
+  --paper2: #1a160e;
+  --paper3: #221c12;
+  --line:   #2a2316;
+  --line2:  #3a3122;
+  --rule:   #1f1a10;
+  --quill:  #b8ad95;
+  --whisper:#52483a;
+  --sand:   #b8a880;
+  --moss:   #6a8a5a;
+  --clay:   #9a4a3a;
+  --sky:    #6a8aa8;
+
+  /* Typography */
+  --font:  'Space Grotesk', system-ui, sans-serif;
+  --mono:  'Space Mono', monospace;
+  --serif: 'Newsreader', Georgia, serif;
+
+  /* Radii */
+  --r-chip: 6px;
+  --r-card: 12px;
+
+  /* Header */
+  --header-bg:           #0a0806;
+  --header-surface:      #14110b;
+  --header-border:       #2a2316;
+  --header-divider:      #1f1a10;
+  --header-text:         #e6dfd1;
+  --header-muted:        #837759;
+  --header-dim:          #52483a;
+  --accent-gold:         #c8893f;
+  --accent-gold-strong:  #e0a55a;
+  --accent-weather:      #6a8aa8;
+  --accent-money:        #6a8a5a;
+}

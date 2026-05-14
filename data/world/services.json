@@ -1,0 +1,112 @@
+{
+  "services": [
+    {
+      "id": "supermarket",
+      "label": "Supermarket",
+      "icon": "🛒",
+      "iconName": "shopping-bag",
+      "purpose": "Supplies and logistics",
+      "defaultOpen": "08:00",
+      "defaultClose": "21:00",
+      "nightAvailability": false,
+      "description": "Stock up before the next stretch.",
+      "optionIds": ["water", "snack", "dry_fruits", "energy_gel", "electrolytes", "prepared_meal", "supply_pack", "medical_kit", "tools"]
+    },
+    {
+      "id": "workshop",
+      "label": "Workshop",
+      "icon": "🔧",
+      "iconName": "wrench",
+      "purpose": "Bike maintenance",
+      "defaultOpen": "09:00",
+      "defaultClose": "18:00",
+      "nightAvailability": false,
+      "description": "Sort out mechanical issues before they grow.",
+      "optionIds": ["quick_check", "basic_adjustment", "full_repair", "chain_lube", "tire_replacement"]
+    },
+    {
+      "id": "cafe",
+      "label": "Cafe",
+      "icon": "☕",
+      "iconName": "coffee",
+      "purpose": "Warm food and morale",
+      "defaultOpen": "07:00",
+      "defaultClose": "22:00",
+      "nightAvailability": false,
+      "description": "Warm up, eat, and reset your head.",
+      "optionIds": ["quick_coffee", "breakfast", "hot_meal", "long_break"]
+    },
+    {
+      "id": "lodging",
+      "label": "Lodging",
+      "icon": "🛏",
+      "iconName": "bed",
+      "purpose": "Rest and recovery",
+      "defaultOpen": "14:00",
+      "defaultClose": "23:00",
+      "nightAvailability": true,
+      "description": "Recover properly when the ride has taken its share.",
+      "optionIds": ["short_rest", "few_hours_sleep", "full_night", "good_room"]
+    },
+    {
+      "id": "pharmacy",
+      "label": "Pharmacy",
+      "icon": "✚",
+      "iconName": "cross",
+      "purpose": "Health and prevention",
+      "defaultOpen": "09:00",
+      "defaultClose": "20:00",
+      "nightAvailability": false,
+      "description": "Prevent small body problems from becoming ride-ending ones.",
+      "optionIds": ["basic_care", "pain_relief", "anti_chafing", "emergency_kit"]
+    },
+    {
+      "id": "gas_station",
+      "label": "Gas station",
+      "icon": "⛽",
+      "iconName": "fuel",
+      "purpose": "Night survival supplies",
+      "defaultOpen": "00:00",
+      "defaultClose": "23:59",
+      "nightAvailability": true,
+      "description": "Basic emergency supplies when everything else is dark.",
+      "optionIds": ["water", "snack", "energy_gel", "electrolytes"]
+    },
+    {
+      "id": "bakery",
+      "label": "Bakery",
+      "icon": "🥐",
+      "iconName": "croissant",
+      "purpose": "Morning nutrition",
+      "defaultOpen": "06:00",
+      "defaultClose": "14:00",
+      "nightAvailability": false,
+      "description": "Simple morning food that travels well.",
+      "optionIds": ["snack", "breakfast"]
+    },
+    {
+      "id": "camping",
+      "label": "Camping",
+      "icon": "⛺",
+      "iconName": "tent",
+      "purpose": "Outdoor overnight stay",
+      "defaultOpen": "08:00",
+      "defaultClose": "20:00",
+      "nightAvailability": true,
+      "description": "Basic outdoor recovery with limited comfort.",
+      "optionIds": ["short_rest", "few_hours_sleep", "full_night"]
+    },
+    {
+      "id": "shelter",
+      "label": "Shelter",
+      "icon": "⌂",
+      "iconName": "house",
+      "purpose": "Protection from weather",
+      "defaultOpen": "00:00",
+      "defaultClose": "23:59",
+      "nightAvailability": true,
+      "description": "A dry place to stop, think, and recover a little.",
+      "optionIds": ["short_rest", "basic_care"]
+    }
+  ]
+}

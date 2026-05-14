@@ -1,0 +1,40 @@
+{
+  "timeBlocks": [
+    {
+      "id": "dawn",
+      "from": "05:00",
+      "to": "07:00",
+      "label": "Dawn",
+      "worldFeeling": "Cold dawn preparation"
+    },
+    {
+      "id": "morning",
+      "from": "07:00",
+      "to": "11:00",
+      "label": "Morning",
+      "worldFeeling": "Morning activity"
+    },
+    {
+      "id": "day",
+      "from": "11:00",
+      "to": "18:00",
+      "label": "Day",
+      "worldFeeling": "Full activity"
+    },
+    {
+      "id": "evening",
+      "from": "18:00",
+      "to": "22:00",
+      "label": "Evening",
+      "worldFeeling": "Evening slowdown"
+    },
+    {
+      "id": "night",
+      "from": "22:00",
+      "to": "05:00",
+      "label": "Night",
+      "worldFeeling": "Isolation and fatigue"
+    }
+  ],
+  "closingSoonMinutes": 60
+}
